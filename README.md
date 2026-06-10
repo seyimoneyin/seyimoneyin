@@ -122,9 +122,9 @@ I am a detail-oriented and results-driven Software QA Engineer with 4+ years of 
 
 ## 📊 GitHub Stats:
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Karim-onward&theme=dracula&show_icons=true&hide_border=false&count_private=true)<br/>
-![GitHub Streak](https://streak-stats.demolab.com?user=Karim-onward&theme=dracula&hide_border=false)<br/>
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Karim-onward&theme=dracula&show_icons=true&hide_border=false&layout=compact)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=seyimoneyin&theme=dracula&show_icons=true&hide_border=false&count_private=true)<br/>
+![GitHub Streak](https://streak-stats.demolab.com?user=seyimoneyin&theme=dracula&hide_border=false)<br/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=seyi-moneyin&theme=dracula&show_icons=true&hide_border=false&layout=compact)
 
 ---
 
